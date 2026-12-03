@@ -7,7 +7,7 @@ open Lake DSL
 
 require jose from git "https://github.com/paulbutcher/lean-jose" @ "v0.3.1"
 
-require «lean-libcrypto» from git "https://github.com/paulbutcher/lean-libcrypto" @ "v0.3.0"
+require «lean-libcrypto» from git "https://github.com/paulbutcher/lean-libcrypto" @ "v0.4.0"
 
 package «jose-libcrypto» where
   version := v!"0.2.1"
