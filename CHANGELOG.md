@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.3.0 - 2026-12-03
+
+- Breaking: updated to `lean-libcrypto` 0.4.0, whose `ParamValue.int`, `ParamValue.uint`, `PssSaltLength.bytes`, `Kdf.derive` and `Cipher.Ctx.getOctets` take a proof that the value is in range; supply one where a literal does not.
+
 ## 0.2.1 - 2026-11-24
 
 - Chore: bump dependencies.
