@@ -10,7 +10,7 @@ require jose from git "https://github.com/paulbutcher/lean-jose" @ "v0.4.0"
 require «lean-libcrypto» from git "https://github.com/paulbutcher/lean-libcrypto" @ "v0.4.0"
 
 package «jose-libcrypto» where
-  version := v!"0.3.0"
+  version := v!"0.4.0"
   leanOptions := #[
     ⟨`autoImplicit, false⟩,
     ⟨`relaxedAutoImplicit, false⟩,
