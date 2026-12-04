@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.4.0 - 2026-12-04
+
+- Breaking: updated to `jose` 0.4.0, which moves to `json` 0.5.0; code using the `Json` that `Jose` re-exports should follow `json`'s changelog for what replaces what.
+
 ## 0.3.0 - 2026-12-03
 
 - Breaking: updated to `lean-libcrypto` 0.4.0, whose `ParamValue.int`, `ParamValue.uint`, `PssSaltLength.bytes`, `Kdf.derive` and `Cipher.Ctx.getOctets` take a proof that the value is in range; supply one where a literal does not.
